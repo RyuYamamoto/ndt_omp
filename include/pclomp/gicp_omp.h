@@ -365,6 +365,7 @@ namespace pclomp
         double operator() (const Vector6d& x) override;
         void  df(const Vector6d &x, Vector6d &df) override;
         void fdf(const Vector6d &x, double &f, Vector6d &df) override;
+        BFGSSpace::Status checkGradient(const Vector6d &g) override;
 
         const GeneralizedIterativeClosestPoint *gicp_;
       };
